@@ -1,4 +1,4 @@
-# esp_spi_master
+# esp-spi-master
 
 Runtime-ready skeleton for generic SPI master device bring-up and probing.
 
